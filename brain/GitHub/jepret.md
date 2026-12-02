@@ -100,3 +100,11 @@ publish: true
 - `tools/upload_stock.py` real uploads untested (no contributor credentials); Adobe SFTP needs Adobe to enable it.
 
 Related: E:\StockAutopilot (Python kit, same job, offline).
+
+## Camera settings panel (2026-12-01, from the MacBook Pro)
+
+- New panel **Camera settings: a6400, small files, good quality** (`camera.js`): 21 settings in menu order (photos, video, everyday setup) with the reason for each, tick boxes kept on the device (`jepret-camera-done`), how much video fits on a 32-256 GB card, kit-lens (16-50mm) and card/phone notes. EN + ID.
+- Opens from the start screen link or directly at https://juw12.github.io/jepret/#camera-panel. Service worker `jepret-v14` caches it for offline use.
+- Values: JPEG Fine L 24M 3:2, Single Shooting; PAL, XAVC S 4K 25p 60M, Proxy off, Picture Profile off, SteadyShot on; A mode, ISO AUTO 100-6400, Min SS Fast, AF-C, Tracking: Flexible Spot M, Face/Eye priority on, Creative Style Standard, DRO Auto, AWB, Memory 1 photo / 2 video.
+- Pull request 6, merge on main 2026-12-01. test.html 73/73 (8 new). Tilik on the live address as iPhone 15, iPhone SE, Pixel 7, Galaxy S24, light and dark, opened as from the home screen: no fault found; 7 header controls under 44 px remain as warnings (brand, theme, install and the like).
+- `app/build.ps1` now copies `onspot.js` and `camera.js` (onspot.js was missing from its list). Open: the same two names are not in the path filter of `.github/workflows/windows.yml`, because juwpegatron's sign-in has no workflow scope; a push that changes only those two files does not rebuild Jepret.exe.
