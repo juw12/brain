@@ -10,7 +10,7 @@ tags:
   - ai-security
 repo: "https://github.com/juw12/hexbane"
 visibility: public
-updated: 2026-11-10
+updated: 2026-12-04
 source: hone
 claim: "Built Hexbane: scans AI agent skills, MCP servers and tool lists for prompt injection, hidden or disguised text, secret theft and risky commands before they load, then gates tool calls and chat at run time."
 role: author
@@ -22,7 +22,7 @@ publish: true
 
 > Breaks the hex before your AI agent falls for it. Three gates: **load gate** (scan skills / MCP configs / tool manifests / scripts, rug-pull pinning with `hexbane lock`), **call gate** (tool-call and tool-output checks), **chat gate** (the ScopeGuard engine: keeps an assistant on its mission).
 
-- **Repo:** https://github.com/juw12/hexbane (public, release v0.2.2).
+- **Repo:** https://github.com/juw12/goalie (public, release v0.4.11 on 3 Dec 2026, releases publish themselves since then; called hexbane until v0.4.0; `pip install agent-goalie`).
 - **Live app:** https://juw12.github.io/hexbane/ (browser scanner, same rules.json as the CLI)
 - **Landing page:** https://juw12.github.io/p/hexbane/
 - **Language:** Python (stdlib) + vanilla JS
@@ -47,3 +47,6 @@ publish: true
 ## Lineage
 
 - Built from ScopeGuard (code in juw12/steward `apps/playground`, untouched).
+- 2026-12-03: v0.4.11 (`goalie --version`). A release is one merged PR; profile, portfolio card, landing page and promo kit follow by themselves. See 2026-12-03 2040 goalie automation.
+- 2026-12-04: GitHub Marketplace Developer Agreement accepted for juw12; the listing waits on Juwen's "Confirm access" on the v0.4.11 release page. GitHub's "Latest" label was on v0.4.8, moved to v0.4.11; each release now sets and checks it (PR #40, `4dadd6f`). See 2026-12-04 1210 goalie marketplace + latest label.
+- 2026-12-04 (later): **on the GitHub Marketplace**, https://github.com/marketplace/actions/goalie-scan (v0.4.11, Security + Code Scanning Ready). Juwen confirmed access himself; the README links to it (PR #41, `f35ecb7`). Each later release needs his tick + confirm.
